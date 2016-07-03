@@ -88,9 +88,9 @@ type 4:
 
 
 
-##How to define  mutable variables in scala 
+#How to define  mutable variables in scala 
 
-#1. How to define integer   variables in Scala
+#1. How to define integer variables in Scala
 
 
 syntax 1 
